@@ -1,0 +1,23 @@
+.navbarItems {
+  display: flex-end;
+  align-items: flex-end;
+  margin-top: 10px;
+}
+
+.leftItems {
+  display: flex-end;
+  align-items: flex-end;
+  gap: 60px;
+}
+
+.header-fixed{
+position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 0;
+    transition: all 0.2s ease-in-out;
+    height: auto;
+    z-index: 10000;
+    background: #fff;
+}

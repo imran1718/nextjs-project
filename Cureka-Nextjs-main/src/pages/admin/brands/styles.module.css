@@ -1,0 +1,80 @@
+.container {
+    padding: 20px !important;
+
+}
+
+.container {
+    font-family: "Rubik-regular" !important;
+    color: #686c71;
+    font-size: 14px;
+    background-color: #f9f7f9;
+    letter-spacing: 0.3px;
+}
+
+.titleColumn {
+    max-width: 700px !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.card {
+    min-height: 300px;
+    position: relative;
+
+    .cardHeader {
+        margin-bottom: 12px;
+        display: flex;
+        justify-content: space-between;
+
+
+    }
+
+    .noRecordFoundMessage {
+        position: absolute;
+        transform: translate(-50%, -50%);
+        top: 50%;
+        left: 50%;
+        text-align: center;
+    }
+}
+
+.title {
+    font-size: 20px;
+    color: #004a98;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.addButton,
+.addButton:hover,
+.addButton:focus {
+    color: #fff !important;
+    background-color: #004a98 !important;
+    border-color: #004a98 !important;
+    margin-left: 10px !important;
+
+}
+
+.searchInput {
+    padding: 0.375rem 0.75rem;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+}
+.formItems {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    .submitButton {
+        margin: auto;
+        width: 200px;
+        color: #fff !important;
+        background-color: #004a98 !important;
+        border-color: #004a98 !important;
+    }
+
+    .errorText {
+        color: rgb(255, 58, 58) !important;
+    }
+}

@@ -1,0 +1,1165 @@
+
+/* CUSULTATION */
+.category-widget {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+    display: block;
+    margin-bottom: 10px;
+}
+.categorylable{
+      font-weight: 600;
+      font-size: 14px;
+      color: #000;
+}
+.doctor-category{
+  width: 100px;
+  text-align: center;
+  margin: 14px;
+}
+.symptoms-widget {
+    width: 100px;
+    height: 100px;
+    border: 1px solid #c6e1ff;
+    border-radius: 10px;
+    background: #eaf4ff;
+    display: block;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+.bg-section{
+  background:#EAF4FF
+}
+.choose-widget{
+    border: 1px solid #c6e1ff;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+.text-color{
+  color: #002246;
+}
+.accordion-item {
+  border: none;
+  border-bottom: 1px solid #eee;
+}
+
+.accordion-button {
+  font-weight: 600;
+  font-size: 1rem;
+}
+.faqs-section .accordion-item {
+    margin-bottom: 15px;
+    border-radius: 0px !important;
+    border: 0px solid #bcc9d7 !important;
+    background: #fafbfd;
+    box-shadow: none !important;
+    border-bottom: 1px solid #bcc9d7 !important;
+}
+.faqs-section .accordion-button:focus{
+    box-shadow: none !important;
+}
+.doctor-card {
+  border: 1px solid #e3e3e3;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8faff;
+}
+
+.specialist-border {
+ padding: 16px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: 
+    linear-gradient(white, white) padding-box,  /* inner background */
+    linear-gradient(122.88deg, #004A98, #1D976C) border-box; /* border gradient */
+  background-origin: padding-box, border-box;
+  background-clip: padding-box, border-box;
+   
+}
+.doctor-img {
+  width: 100px;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+.doctor-header {
+  display: flex;
+  width: 100%;
+  align-items: center;
+}
+
+.doctor-info {
+  flex-grow: 1;
+}
+
+.specialization {
+  color: #004A98;
+  font-weight: bold;
+}
+
+.consultations-box {
+  text-align: right;
+}
+
+.consultations-box .price {
+  margin: 8px 0;
+}
+
+.consultations-box del {
+  color: grey;
+  margin-right: 5px;
+}
+
+.book-btn {
+  border: 1px solid #ff5722;
+  color: #ff5722;
+  padding: 10px 14px;
+  border-radius: 35px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+.book-btn:hover {
+  background-color: #ff5722;
+  color: #ffffff;
+  padding: 10px 14px;
+  border-radius: 35px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+.specialist-label {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: linear-gradient(to right, #007bff, #00c6ff);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 0 0 0 8px;
+  font-weight: bold;
+}
+.filters-container {
+  width: 250px;
+}
+
+.filters-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.filters-header h4 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.clear-all {
+  color: #f97316 !important; 
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: 600 !important;
+}
+
+.filter-section {
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.filter-options {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: #374151;
+  gap: 8px;
+}
+.count-consul{
+  background: #ddedff;
+    border-radius: 24px;
+    padding: 2px 10px;
+    margin-top: 5px;
+    font-size: 12px;
+
+}
+.dott{
+    width: 7px;
+    height: 7px;
+    background: #004A98;
+    border-radius: 50px;
+    margin-right: 3px;
+  
+}
+.specialist-label{
+   position: relative;
+      padding: 12px 30px;
+      background: linear-gradient(122.88deg, #1D976C 0%, #004A98 100%);
+      border-top: 2px solid transparent;
+      border-image: linear-gradient(122.88deg, #004A98 0%, #1D976C 105.66%);
+      border-image-slice: 1;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      border-bottom-left-radius: 10px;
+      border-bottom-right-radius: 10px;
+}
+.specialist-img{
+    top: 0px;
+    margin: 0 auto;
+    position: absolute;
+    left: 50%;
+}
+.doctor-list-container h3{
+   font-weight: 600;
+}
+.widget-box{
+  border: 1px solid #e1e1e1;
+  border-radius: 12px;
+  padding: 24px;
+}
+.top-section {
+  align-items: start;
+  position: relative;
+  padding-bottom: 20px;
+  border-bottom: 1px dashed #ddd;
+}
+
+.doctor-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-right: 20px;
+}
+
+.doctor-info {
+  flex-grow: 1;
+}
+
+.doctor-info h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.designation {
+  color: #0a66c2;
+  margin: 4px 0;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.education, .experience, .languages {
+  font-size: 15px;
+  margin: 2px 0;
+  color: #555;
+}
+
+.consult-count {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 12px;
+  color: #777;
+}
+
+.badge {
+  position: absolute;
+  bottom: 10px;
+  left: 100px;
+  background-color: #1e90ff;
+  color: white;
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 6px;
+}
+
+/* .section {
+  margin-top: 20px;
+} */
+
+.section h4 {
+  margin-bottom: 8px;
+  font-size: 17px;
+  color: #333;
+  font-weight: 600;
+}
+
+.reg-id {
+  font-size: 14px;
+  color: #444;
+}
+
+.about-text {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+
+.expertise-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.expertise-tags span {
+  color: #333;
+  padding: 10px 12px;
+  font-size: 14px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+.doctor-img{
+    width: 150px;
+    height: 175px;
+    margin-right: 10px;
+}
+.specialisttwo-img{
+   position: absolute;
+    bottom: 0px;
+    left: 15px;
+}
+.booking-card {
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+}
+
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-header h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.booking-header span {
+  font-weight: 400;
+}
+
+.price-info {
+  text-align: right;
+}
+
+.mrp {
+  font-size: 14px;
+  color: #999;
+}
+
+.discounted {
+  display: block;
+  font-weight: 600;
+  font-size: 18px;
+  color: #000;
+}
+
+
+.section-title {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.date-scroll {
+  display: flex;
+  overflow-x: auto;
+  gap: 12px;
+  padding-bottom: 10px;
+}
+
+.date-card {
+  min-width: 60px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.date-card .date-num {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 4px 0;
+}
+
+.date-card.active {
+  border: 2px solid #1d75e5;
+  color: #1d75e5;
+  background-color: #f4faff;
+}
+
+.slots-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.slot-btn {
+  flex: 1 0 45%;
+  border: 1px solid #ccc;
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 24px;
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.slot-btn.selected {
+  border: 2px solid #007bff;
+  color: #007bff;
+  background-color: #eaf3ff;
+}
+
+.confirm-btn {
+  width: 100%;
+  background-color: #f35400;
+  color: white;
+  padding: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-top: 24px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.confirm-btn:hover {
+  background-color: #d94c00;
+}
+.booking-card {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  max-width: 600px;
+  margin: auto;
+}
+
+.booking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.booking-header h3 {
+  font-size: 20px;
+}
+
+.booking-header span {
+  font-weight: bold;
+}
+
+.price-info {
+  text-align: right;
+}
+
+.price-info .mrp {
+  color: #999;
+  font-size: 12px;
+}
+
+.price-info .discounted {
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+}
+.fs-11{
+  font-size: 11px;
+}
+.section-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* Horizontal Scroll Styles */
+.horizontal-scroll {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.date-btn {
+  min-width: 60px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  text-align: center;
+  cursor: pointer;
+}
+
+.date-btn.active {
+  border: 2px solid #007bff;
+  background-color: #e6f0ff;
+}
+
+.date-btn .day {
+  font-size: 12px;
+  color: #555;
+}
+
+.date-btn .date {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.date-btn .month {
+  font-size: 12px;
+  color: #777;
+}
+
+/* Slots Grid */
+.slots-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.slot-btn {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 999px;
+  background-color: #f8f8f8;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.slot-btn.selected {
+  border-color: #007bff;
+  background-color: #e6f0ff;
+  font-weight: bold;
+}
+
+.booking-confirm-btn {
+  margin-top: 20px;
+  width: 100%;
+  display: block;
+  background-color: #f25900;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  width: 100%;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  cursor: pointer;
+}
+.booking-confirm-btn:hover {
+  margin-top: 20px;
+  display: block;
+  background-color: #f25900;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  width: 100%;
+  font-weight: 600;
+  font-size: 16px;
+  text-align: center;
+  cursor: pointer;
+}
+.form-container {
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+  border: 1px solid #ccc;;
+}
+.form-container h3{
+   font-size: 18px;
+   font-weight: 600;
+   text-transform: inherit;
+}
+.patientDetails{
+  padding: 25px 20px;
+  background-color: #f5f9ff;
+  border-radius: 12px;
+}
+.form-container label {
+  font-weight: 500;
+  display: block;
+  margin-top: 25px;
+  margin-bottom: 5px;
+  font-size: 15px;
+}
+
+input[type="text"],
+select,
+input[type="file"] {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cfd8dc;
+  border-radius: 38px;
+  outline: none;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+.gender-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.gender-buttons button {
+  padding: 8px 14px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.gender-buttons button.selected {
+  border: 1px solid #f25900;
+
+}
+
+.upload-box {
+  margin-top: 20px;
+  background: #e6f0ff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.uploaded-list {
+  margin-top: 10px;
+}
+
+.uploaded-item {
+  background: white;
+  border: 1px dashed #b0bec5;
+  border-radius: 5px;
+  padding: 6px 10px;
+  margin-bottom: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.uploaded-item button {
+  background: transparent;
+  border: none;
+  color: #e53935;
+  cursor: pointer;
+}
+
+.save-btn {
+  background-color: #ff6d00;
+  color: white;
+  padding: 12px 20px;
+  font-weight: bold;
+  width: 100%;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+ .booking-section {
+      padding: 10px;
+    }
+
+    .booking-label {
+      color: #999;
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+
+    .booking-details {
+      display: flex;
+      align-items: center;
+      font-size: 16px;
+      color: #004c97;
+      font-weight: 500;
+    }
+
+    .calendar-icon {
+      width: 18px;
+      height: 18px;
+      margin-right: 8px;
+    }
+
+    .booking-date-time {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .divider {
+      color: #ccc;
+      margin: 0 6px;
+    }
+    .edit-btn {
+  border: 1px solid #f26522;
+  color: #f26522;
+  background: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.patient-info {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  margin-bottom: 5px;
+  padding-bottom: 15px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  background: #ddd;
+  border-radius: 50%;
+}
+
+.report-files {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.report-btn {
+padding: 6px 12px;
+  font-size: 13px;
+  border: 1px solid #7CBCFF;
+  border-radius: 7px;
+  background: #f8f8f8;
+  cursor: pointer;
+}
+
+.offer-section {
+  background: #f7fdfc;
+}
+
+.offer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.viewAll {
+  font-size: 14px;
+  color:  #60524A;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.offer-card {
+  background: #e6f5ef;
+  padding: 10px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px dashed #44bba4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remove-btn {
+  font-size: 13px;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 3px 8px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.wallet-payment {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.wallet-info {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.patientDetails h4{
+   font-size: 17px;
+   font-weight: 600;
+}
+.paymentcard h5{
+  font-weight: 600;
+  font-size: 15px;
+  color: #3D3D3D;
+;
+}
+
+.wallet-icon {
+  font-size: 24px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+}
+
+.total {
+  font-size: 16px;
+}
+
+.green {
+  color: green;
+}
+
+.confirmation-bar {
+  background: linear-gradient(122.88deg, #004A98 0%, #1D976C 105.66%);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  border-radius: 30px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.payment-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.amount {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.pay-btn {
+  background: #f26522;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.paymentcontainer {
+  max-width: 400px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f9f9f9;
+  padding: 20px;
+}
+
+.paymentcard {
+  background: white;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+
+.paymentcard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+ .pricecustom-checkbox {
+      appearance: none;
+      -webkit-appearance: none;
+      background-color: #fff;
+      border: 2px solid #ccc;
+      padding: 10px;
+      border-radius: 4px;
+      display: inline-block;
+      position: relative;
+      width: 25px;
+      height: 25px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    /* When checked */
+    .pricecustom-checkbox:checked {
+      background-color: #3cb371; /* green */
+      border-color: #3cb371;
+    }
+
+    /* Checkmark */
+    .pricecustom-checkbox:checked::after {
+      content: "✔";
+      color: white;
+      font-size: 16px;
+      position: absolute;
+      top: 0;
+      left: 4px;
+    }
+    .booking-wrapper {
+    max-width: 425px !important;
+    margin: auto;
+    font-family: 'Segoe UI', sans-serif;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    border: 1px solid #dce0e5;
+    padding: 0px;
+  }
+
+.booking-Confirmed {
+  background: #004A98;
+  color: white;
+  text-align: center;
+  padding: 30px 65px 20px;
+}
+.booking-Confirmed p{
+  font-size: 17px;
+}
+.booking-Confirmed .booking-text{
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.booking-icon {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 10px;
+}
+
+.booking-content {
+  background: #EAF4FF;
+  padding: 20px;
+}
+
+.section {
+  margin-bottom: 16px;
+  border-bottom: 1px dashed #ccc;
+  /* padding-bottom: 12px; */
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section-title {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 4px;
+}
+
+.section-title p{
+  font-size: 13px;
+  color: #777;
+}
+
+.time-info {
+  font-size: 14px;
+  color: #333;
+}
+
+.calendar-icon {
+  margin-right: 6px;
+}
+
+.details-btn {
+  padding: 6px 12px;
+  border: 1px solid #E75204;
+  color: #E75204;
+  background: white;
+  border-radius: 30px;
+  font-size: 12px;
+  cursor: pointer;
+  height: 28px;
+}
+
+.row-space-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.dot {
+  position: relative;
+  padding-left: 16px;
+  font-size: 14px;
+  color: #333;
+}
+
+.dot::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  /* background: green; */
+  border-radius: 50%;
+}
+
+.success-banner {
+  margin-top: 20px;
+  background: #015ec2;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+}
+
+.success-banner .emoji {
+  margin-right: 8px;
+}
+.booking-content .section-title {
+    font-weight: 500;
+}
+@media (min-width: 567px) {
+  .w-40{
+    width: 40%;
+  }
+}
+.order-display{
+  border: 1px solid #bcc9d7  !important;
+  max-width: 700px !important;
+}
+
+.consultation-container {
+  max-width: 700px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.consultation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.consultation-filter-btn {
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.consultation-card {
+  display: flex;
+  border: 0px solid #ccc;
+  border-left: 4px solid transparent;
+  padding: 16px;
+  border-radius: 10px;
+  margin-top: 12px;
+  background-color: #fff;
+  position: relative;
+  align-items: start;
+}
+
+.consultation-doctor-img {
+  width: 100px;
+  height: 120px;
+  border-radius: 10px;
+  margin-right: 16px;
+  object-fit: cover;
+}
+
+.consultation-info {
+  flex: 1;
+}
+
+.consultation-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.consultation-specialty {
+  color: #004A98;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.consultation-details {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #555;
+}
+
+.consultation-note {
+  font-size: 13px;
+  color: #888;
+  margin-top: 6px;
+}
+
+.consultation-status {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.consultation-status.cancelled {
+  color: red;
+}
+
+.consultation-status.booked,
+.consultation-status.completed {
+  color: green;
+}
+
+.consultation-blue-dot {
+  color: #007bff;
+  font-size: 18px;
+}
+
+.consultation-action-btn {
+  border: 1px solid #E75204 !important;
+  color: #E75204;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  background: rgba(231, 82, 4, 0.2);
+  width: 100%;
+}
+
+.consultation-card.cancelled .action-btn {
+  display: none;
+}
